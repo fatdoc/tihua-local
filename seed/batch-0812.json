@@ -1,0 +1,358 @@
+{
+  "batchId": "蓟划-2026-0812",
+  "productName": "替抗蓟划 减抗鸡肉",
+  "brand": "替抗蓟划",
+  "platform": "减抗鸡肉全链条质控与溯源平台",
+  "team": "「替抗蓟划」食品安全创新团队",
+  "farm": {
+    "name": "某某基地（基地-A07）",
+    "partners": "合作单位-01、合作单位-02",
+    "location": "场区-03",
+    "house": "3 号密闭鸡舍",
+    "flockId": "FL-2026-0812-A",
+    "breed": "白羽肉鸡（AA+）",
+    "hatchDate": "2026-06-22",
+    "stockDate": "2026-06-22",
+    "plannedSlaughter": "2026-08-12",
+    "count": 8000,
+    "density": "10 只/m²",
+    "feedBrand": "替抗蓟划定制日粮",
+    "additive": "大蓟粗提物",
+    "dose": "5000 mg/kg 饲料（0.5%）",
+    "doseStartDay": 1,
+    "feedNote": "常规添加 5000 mg/kg（0.5%），应激添加 10000 mg/kg（1%），替代饲用抗生素；疫苗免疫按规程执行。",
+    "fcr": 1.58,
+    "fcrControl": 1.65,
+    "mortality": 2.1,
+    "mortalityControl": 4.4,
+    "medLog": [
+      {
+        "date": "2026-06-22",
+        "item": "大蓟粗提物",
+        "dose": "常规 5000 mg/kg（0.5%） / 应激 10000 mg/kg（1%）",
+        "purpose": "替抗提质、抗炎抑菌",
+        "result": "全程执行"
+      },
+      {
+        "date": "2026-06-23",
+        "item": "新城疫 / 法氏囊疫苗",
+        "dose": "按日龄规程",
+        "purpose": "基础免疫",
+        "result": "已执行"
+      },
+      {
+        "date": "2026-07-05",
+        "item": "球虫疫苗",
+        "dose": "按规程",
+        "purpose": "球虫防控（非抗菌药）",
+        "result": "已执行"
+      },
+      {
+        "date": "2026-07-18",
+        "item": "饲用抗生素",
+        "dose": "—",
+        "purpose": "—",
+        "result": "未使用"
+      }
+    ],
+    "houseEnv": {
+      "temp": 24.5,
+      "humidity": 57.8,
+      "nh3": 8,
+      "co2": 1204,
+      "series": [
+        {
+          "at": "2026-08-11 08:00",
+          "temp": 22.7,
+          "humidity": 65.8,
+          "nh3": 7,
+          "co2": 1103
+        },
+        {
+          "at": "2026-08-11 08:30",
+          "temp": 22.5,
+          "humidity": 65.4,
+          "nh3": 7.4,
+          "co2": 1134
+        },
+        {
+          "at": "2026-08-11 09:00",
+          "temp": 22.8,
+          "humidity": 64.7,
+          "nh3": 7.7,
+          "co2": 1162
+        },
+        {
+          "at": "2026-08-11 09:30",
+          "temp": 23.1,
+          "humidity": 62.6,
+          "nh3": 8,
+          "co2": 1191
+        },
+        {
+          "at": "2026-08-11 10:00",
+          "temp": 23.3,
+          "humidity": 62.7,
+          "nh3": 7.5,
+          "co2": 1150
+        },
+        {
+          "at": "2026-08-11 10:30",
+          "temp": 23.8,
+          "humidity": 61.2,
+          "nh3": 7.8,
+          "co2": 1175
+        },
+        {
+          "at": "2026-08-11 11:00",
+          "temp": 24.4,
+          "humidity": 59.3,
+          "nh3": 8.3,
+          "co2": 1214
+        },
+        {
+          "at": "2026-08-11 11:30",
+          "temp": 24.7,
+          "humidity": 58.5,
+          "nh3": 8.7,
+          "co2": 1240
+        },
+        {
+          "at": "2026-08-11 12:00",
+          "temp": 24.5,
+          "humidity": 57.8,
+          "nh3": 8,
+          "co2": 1204
+        },
+        {
+          "at": "2026-08-11 12:30",
+          "temp": 24.9,
+          "humidity": 55.8,
+          "nh3": 8.4,
+          "co2": 1229
+        },
+        {
+          "at": "2026-08-11 13:00",
+          "temp": 25.2,
+          "humidity": 55.6,
+          "nh3": 8.8,
+          "co2": 1264
+        },
+        {
+          "at": "2026-08-11 13:30",
+          "temp": 25,
+          "humidity": 56.3,
+          "nh3": 9.2,
+          "co2": 1294
+        },
+        {
+          "at": "2026-08-11 14:00",
+          "temp": 24.8,
+          "humidity": 56.7,
+          "nh3": 8.5,
+          "co2": 1258
+        },
+        {
+          "at": "2026-08-11 14:30",
+          "temp": 24.8,
+          "humidity": 57.6,
+          "nh3": 9,
+          "co2": 1288
+        },
+        {
+          "at": "2026-08-11 15:00",
+          "temp": 24.6,
+          "humidity": 58.6,
+          "nh3": 9.4,
+          "co2": 1316
+        },
+        {
+          "at": "2026-08-11 15:30",
+          "temp": 24.3,
+          "humidity": 59.3,
+          "nh3": 9.6,
+          "co2": 1351
+        },
+        {
+          "at": "2026-08-11 16:00",
+          "temp": 23.9,
+          "humidity": 59.3,
+          "nh3": 9,
+          "co2": 1307
+        },
+        {
+          "at": "2026-08-11 16:30",
+          "temp": 23.8,
+          "humidity": 60.2,
+          "nh3": 9.5,
+          "co2": 1335
+        },
+        {
+          "at": "2026-08-11 17:00",
+          "temp": 23.6,
+          "humidity": 61.7,
+          "nh3": 9.9,
+          "co2": 1374
+        },
+        {
+          "at": "2026-08-11 17:30",
+          "temp": 23.4,
+          "humidity": 61.8,
+          "nh3": 10.3,
+          "co2": 1401
+        },
+        {
+          "at": "2026-08-11 18:00",
+          "temp": 23.1,
+          "humidity": 64,
+          "nh3": 9.7,
+          "co2": 1365
+        },
+        {
+          "at": "2026-08-11 18:30",
+          "temp": 23.1,
+          "humidity": 62.6,
+          "nh3": 10.1,
+          "co2": 1393
+        },
+        {
+          "at": "2026-08-11 19:00",
+          "temp": 23,
+          "humidity": 62.5,
+          "nh3": 10.5,
+          "co2": 1422
+        }
+      ]
+    }
+  },
+  "screen": {
+    "sampleId": "DJ-0812",
+    "sampleDate": "2026-08-11 09:20",
+    "samplePart": "胸肌 / 肝脏混样",
+    "method": "磁性分散固相萃取（MDSPE）+ 胶体金",
+    "mdspeMin": 40,
+    "goldMin": 5,
+    "target": "氟苯尼考",
+    "qualitative": "阴性",
+    "result": "未检出",
+    "lodNote": "胶体金筛查限与方法检出限对齐：50 μg/kg",
+    "operator": "2 号 安全检测工程师",
+    "qcLine": "质控线显色正常，检测线深于质控线（T深于C）",
+    "notes": "大蓟组汇总为阴性。市售对照阳性，用于证明市售鸡肉存在氟苯尼考滥用；大蓟组全阴性。",
+    "samples": [
+      {
+        "id": "QC-0812-01",
+        "group": "质控组",
+        "tLine": "T≥C",
+        "qualitative": "阴性",
+        "result": "未检出",
+        "note": "质控线与检测线均显色，T≥C"
+      },
+      {
+        "id": "QC-0812-02",
+        "group": "质控组",
+        "tLine": "T≥C",
+        "qualitative": "阴性",
+        "result": "未检出",
+        "note": "质控有效"
+      },
+      {
+        "id": "MKT-0812-01",
+        "group": "市售对照",
+        "tLine": "T浅于C",
+        "qualitative": "阳性",
+        "result": "氟苯尼考超标",
+        "note": "市售鸡肉检出氟苯尼考"
+      },
+      {
+        "id": "MKT-0812-02",
+        "group": "市售对照",
+        "tLine": "不显色",
+        "qualitative": "阳性",
+        "result": "氟苯尼考超标",
+        "note": "检测线未显色"
+      },
+      {
+        "id": "DJ-0812-01",
+        "group": "大蓟鸡肉",
+        "tLine": "T深于C",
+        "qualitative": "阴性",
+        "result": "未检出",
+        "note": "大蓟组阴性"
+      },
+      {
+        "id": "DJ-0812-02",
+        "group": "大蓟鸡肉",
+        "tLine": "T深于C",
+        "qualitative": "阴性",
+        "result": "未检出",
+        "note": "大蓟组阴性"
+      }
+    ],
+    "extra": {
+      "otherResidues": "恩诺沙星、磺胺类、四环素类：未检出",
+      "heavyMetals": "铅、镉、砷、汞：未超标",
+      "protein": "22.4 g/100g",
+      "aminoAcids": "必需氨基酸组成正常",
+      "sensory": "色泽正常，无异味，组织致密"
+    },
+    "instrument": "HPLC",
+    "curveR": 0.9992,
+    "lod": 50,
+    "valueText": "未检出（<50）",
+    "valueNum": "",
+    "unit": "μg/kg",
+    "hplcDate": "2026-08-11 14:40",
+    "hplcOperator": "3 号 分析测试工程师"
+  },
+  "eval": {
+    "IL1b": 18.4,
+    "IL1bCtrl": 46.2,
+    "IL6": 22.1,
+    "IL6Ctrl": 58.7,
+    "TNFa": 15.8,
+    "TNFaCtrl": 41.3,
+    "CRP": 1.2,
+    "CRPCtrl": 4.6,
+    "shannon": 3.42,
+    "shannonCtrl": 2.71,
+    "lactoChange": 28,
+    "ecoliChange": -41,
+    "moisture": 73.8,
+    "tenderness": 24.6,
+    "pH": 5.78,
+    "waterHolding": 79.2,
+    "protein": "22.4",
+    "fat": "2.6",
+    "minerals": "1.1",
+    "vitamins": "B6 0.54 mg/100g",
+    "aminoAcids": "必需氨基酸 8.9 g/100g",
+    "fattyAcids": "不饱和脂肪酸 67.2%",
+    "peptides": "活性肽 1.8 g/100g"
+  },
+  "report": {
+    "generated": true,
+    "generatedAt": "2026-08-11 16:00",
+    "no": "THJH-20260812-001"
+  },
+  "trace": {
+    "generated": true,
+    "generatedAt": "2026-08-11 16:20",
+    "verifyId": "TR-8F2C-0812"
+  },
+  "review": {
+    "sampleAccept": true,
+    "dataReview": true,
+    "reportIssue": true,
+    "reviewed": true,
+    "reviewer": "数据溯源工程师",
+    "reviewedAt": "2026-08-11 16:10"
+  },
+  "program": {
+    "birds": "≥10 万羽",
+    "fcrDrop": "≥0.05",
+    "mortDrop": "≥2 个百分点",
+    "markets": 12,
+    "charityTests": "3000+"
+  }
+}
